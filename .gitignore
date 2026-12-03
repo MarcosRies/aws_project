@@ -1,0 +1,25 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache e compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testes e linters
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
