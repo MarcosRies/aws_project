@@ -46,9 +46,3 @@ def to_dataframe(json_data: list) -> pd.DataFrame:
 
     return df
 
-
-dados = fetch_series_sgs(11,2026,1)
-df = to_dataframe(dados)
-print(df.dtypes)
-print(df.head())
-
